@@ -1,0 +1,7 @@
+additional_features_remaining,removed_at_this_step,cancellation_F1_displayed
+6,None,0.404
+5,adults,0.409
+4,babies,0.409
+3,meal_clean,0.408
+2,reserved_room_type,0.393
+1,total_nights,0.365

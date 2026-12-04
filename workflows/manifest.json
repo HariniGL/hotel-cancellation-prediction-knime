@@ -1,0 +1,46 @@
+[
+  {
+    "experiment": 1,
+    "file": "01_basic_booking_details.knwf",
+    "saved_node_count": 18,
+    "knime_version": "5.12.0",
+    "required_features": [
+      "KNIME Base nodes",
+      "KNIME Ensemble Learning Wrappers"
+    ],
+    "factory_count": 11,
+    "cached_results_included": false,
+    "import_or_model_rerun_validated": false,
+    "reader_setup": "Select the extracted data/hotel_bookings_cleaned.csv in CSV Reader before running."
+  },
+  {
+    "experiment": 2,
+    "file": "02_revised_training_guest_history.knwf",
+    "saved_node_count": 23,
+    "knime_version": "5.12.0",
+    "required_features": [
+      "KNIME Base nodes",
+      "KNIME Ensemble Learning Wrappers",
+      "KNIME Views"
+    ],
+    "factory_count": 13,
+    "cached_results_included": false,
+    "import_or_model_rerun_validated": false,
+    "reader_setup": "Select the extracted data/hotel_bookings_cleaned.csv in CSV Reader before running."
+  },
+  {
+    "experiment": 3,
+    "file": "03_expanded_features_and_selection.knwf",
+    "saved_node_count": 30,
+    "knime_version": "5.12.0",
+    "required_features": [
+      "KNIME Base nodes",
+      "KNIME Ensemble Learning Wrappers",
+      "KNIME Views"
+    ],
+    "factory_count": 14,
+    "cached_results_included": false,
+    "import_or_model_rerun_validated": false,
+    "reader_setup": "Select the extracted data/hotel_bookings_cleaned.csv in CSV Reader before running."
+  }
+]

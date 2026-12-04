@@ -1,0 +1,10 @@
+{
+  "rows": 119390,
+  "columns": 59,
+  "extracted_filename": "hotel_bookings_cleaned.csv",
+  "sha256": "b1cf0debf094dd3579f3c4d53344f2aabd5c3f3f024080e32156f6f17c44b246",
+  "kaggle_dataset": "jessemostipak/hotel-booking-demand",
+  "kaggle_metadata_license": "Attribution 4.0 International (CC BY 4.0)",
+  "metadata_checked_on": "2026-12-03",
+  "derived_file": true
+}

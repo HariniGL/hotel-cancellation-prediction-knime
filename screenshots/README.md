@@ -1,0 +1,1 @@
+Screenshots of my KNIME interface belong here. See [the capture guide](../docs/screenshot-guide.md) for filenames, views and exact results to show. The repository currently uses generated charts and saved workflow previews; it does not present reconstructed figures as screenshots.

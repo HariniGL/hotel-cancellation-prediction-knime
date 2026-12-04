@@ -1,0 +1,1 @@
+The [business report](hotel-cancellation-business-report.pdf) explains the three experiments and hotel recommendations, with linked contents. It is the reviewed 13-page business version. Personal additions made later in a separate Word document are not automatically included; replace this PDF with your final export if needed.

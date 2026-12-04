@@ -1,0 +1,7 @@
+experiment,description,model,training_rows,predictors,test_rows,true_stays_TN,false_cancellation_flags_FP,missed_cancellations_FN,correct_cancellations_TP,accuracy,cancellation_precision,cancellation_recall,cancellation_F1,ROC_AUC
+1,Basic booking details,Decision Tree,82907,5,26565,15288,2875,6558,1844,0.6449087144739318,0.39076075439711805,0.21947155439181149,0.2810761374895206,
+1,Basic booking details,Random Forest,82907,5,26565,18040,123,8127,275,0.6894409937888198,0.6909547738693468,0.03273030230897405,0.0625,
+2,Revised training + guest history,Decision Tree,78015,8,26565,15467,2696,6683,1719,0.6469414643327687,0.38935447338618345,0.2045941442513687,0.2682374970741983,0.603
+2,Revised training + guest history,Random Forest,78015,8,26565,18163,0,8402,0,0.6837191793713533,,0.0,0.0,0.56
+3,Expanded booking details,Decision Tree,78015,14,26565,14773,3390,5417,2985,0.6684735554300771,0.4682352941176471,0.3552725541537729,0.4040062258915883,0.604
+3,Expanded booking details,Random Forest,78015,14,26565,18163,0,8402,0,0.6837191793713533,,0.0,0.0,

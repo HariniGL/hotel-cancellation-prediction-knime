@@ -1,0 +1,1 @@
+The PNG charts are calculated from the project’s recorded counts; they are not KNIME screenshots or new training runs. The workflow SVG previews were saved by KNIME. The training-selection diagram illustrates the documented row partitions. Add original interface screenshots using [the guide](../docs/screenshot-guide.md).
