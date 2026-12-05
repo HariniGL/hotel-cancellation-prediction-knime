@@ -1,6 +1,7 @@
 # Hotel cancellations: can I help a hotel decide whom to follow up with?
 
 **My first KNIME project: building, testing and explaining hotel cancellation predictions.**
+I used **machine learning classification** to predict one of two outcomes for each booking: **stay (0)** or **cancellation/no-show (1)**. I compared a Decision Tree with a Random Forest using KNIME.
 
 A booking looks like future business. If the guest later cancels, the hotel may have little time to sell that room again. I wanted to understand whether booking information could help the reservations team spot some of those cases earlier.
 
@@ -97,7 +98,8 @@ The best displayed F-measure was **0.409**, versus **0.404** with all six inputs
 ### How I built it
 
 I used **KNIME Analytics Platform** for the model workflows:
-
+This is the KNIME workflow I built, from preparing the booking data to training and evaluating the models.
+![My final KNIME workflow](screenshots/Picture1.png)
 ```text
 Prepared booking data
   → date-based training/test selection
@@ -117,7 +119,7 @@ The [methodology](docs/methodology.md) explains the dates, model settings, fallb
 ### What this project taught me
 
 - A working model is not automatically useful for a business decision.
-- Accuracy can hide failure: “everyone stays” is 68.4% accurate here but catches no cancellations.
+- Accuracy can hide failure: “everyone stays” is 68.4% accurate here but catches no cancellations (Eg.Random Forest).
 - More trees did not mean better cancellation detection in these runs.
 - Some extra booking details helped; adding features alone did not create a strong ranking model.
 - The cost of acting on a prediction matters as much as the score.
